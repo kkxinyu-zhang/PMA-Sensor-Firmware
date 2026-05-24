@@ -1,0 +1,48 @@
+# Claude / local AI workspace
+.claude/
+Claude.md
+CLAUDE.md
+DEVELOPMENT_LOG.md
+
+# Local tests
+tests/
+
+# Build output directories
+_build/
+Objects/
+Listings/
+
+# Keil build outputs
+*.o
+*.d
+*.crf
+*.htm
+*.lnp
+*.map
+*.axf
+*.hex
+*.bin
+*.elf
+*.sct
+
+# Keil user/session files
+*.uvguix.*
+*.uvoptx
+*.bak
+*.dep
+
+# J-Link
+JLinkLog.txt
+JLink.log
+JLinkSettings.ini
+
+# Editor files
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary/log files
+*.tmp
+*.log
